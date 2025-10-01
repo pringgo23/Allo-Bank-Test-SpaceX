@@ -33,8 +33,6 @@ function navigateToDetail (id: string) {
 
 function openForm() {
   showForm.value = true;
-  console.log('Open form clicked');
-  
 }
 
 onMounted(() => {

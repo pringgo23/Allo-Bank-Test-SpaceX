@@ -28,8 +28,6 @@ async function loadRocketDetail() {
 
 function goBack() {
   router.push('/')
-  console.log('Back button clicked');
-  
 }
 
 onMounted(async () => {
